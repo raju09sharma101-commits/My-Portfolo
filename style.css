@@ -616,3 +616,77 @@ footer ul li a:hover {
         font-size: 0.85rem;
     }
 }
+
+@media (max-width: 450px) {
+    
+    section {
+        padding: 5rem 1rem;
+    }
+
+   
+    .about .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about img {
+        width: 150px; 
+    }
+
+    .info-box h1 {
+        font-size: 1.8rem; 
+
+    .info-box h3 {
+        font-size: 1rem;
+    }
+
+    .info-box span {
+        font-size: 1.1rem;
+    }
+
+   
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .grid-card {
+        min-height: auto;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    #experience-info img {
+        width: 100%;
+        height: auto;
+    }
+
+   
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .project-card h3 {
+        font-size: 1.8rem;
+    }
+
+    .project-card img {
+        width: 100%;
+    }
+
+    
+    .input input {
+        width: 100%;
+    }
+
+    .input-box input::placeholder {
+        font-size: 1.2rem; 
+    }
+
+  
+    .section-title, #section-title {
+        font-size: 1.6rem !important;
+        padding-bottom: 2rem;
+    }
+}
